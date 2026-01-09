@@ -1,0 +1,17 @@
+{
+    "name": "auriane/touchepasauklaxon",
+    "autoload": {
+        "psr-4": {
+            "Auriane\\Touchepasauklaxon\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Auriane Oliveira",
+            "email": "oliveira.auriane07@gmail.com"
+        }
+    ],
+    "require": {
+        "izniburak/router": "^3.1"
+    }
+}
